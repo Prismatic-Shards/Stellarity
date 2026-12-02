@@ -51,6 +51,7 @@
       scoreboard objectives add stellarity.config.nerf_elytra dummy
       scoreboard objectives add stellarity.config.boss_status_messages dummy
       scoreboard objectives add stellarity.config.migrations dummy
+      scoreboard objectives add stellarity.config.lock_the_end dummy
       scoreboard objectives add stellarity.config.shulking_break dummy
       scoreboard objectives add stellarity.config.enable_empress_of_light dummy
       scoreboard objectives add stellarity.config.enable_shulking dummy
@@ -411,3 +412,6 @@ execute unless score #stellarity.config stellarity.config.join_message matches 0
 
 # Dialog Admin Menu Trigger
  scoreboard objectives add stellarity.dialog.admin trigger
+
+# End City marker status
+scoreboard objectives add stellarity.end_city.status dummy

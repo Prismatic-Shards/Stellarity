@@ -5,19 +5,6 @@
       "rules": [
         {
           "location_predicate": {
-            "predicate_type": "minecraft:block_match",
-            "block": "minecraft:air"
-          },
-          "input_predicate": {
-            "predicate_type": "minecraft:block_match",
-            "block": "minecraft:dirt"
-          },
-          "output_state": {
-            "Name": "minecraft:air"
-          }
-        },
-        {
-          "location_predicate": {
             "predicate_type": "minecraft:always_true"
           },
           "input_predicate": {
@@ -36,7 +23,7 @@
           "input_predicate": {
             "predicate_type": "minecraft:random_block_match",
             "block": "minecraft:dirt",
-            "probability": 0.3
+            "probability": 0.25
           },
           "output_state": {
             "Name": "minecraft:coarse_dirt"
@@ -49,10 +36,10 @@
           "input_predicate": {
             "predicate_type": "minecraft:random_block_match",
             "block": "minecraft:dirt",
-            "probability": 0.8
+            "probability": 0.35
           },
           "output_state": {
-            "Name": "minecraft:sand"
+            "Name": "minecraft:gravel"
           }
         },
         {
@@ -60,12 +47,11 @@
             "predicate_type": "minecraft:always_true"
           },
           "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:dirt",
-            "probability": 0.15
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:dirt"
           },
           "output_state": {
-            "Name": "minecraft:gravel"
+            "Name": "minecraft:sand"
           }
         }
       ]
@@ -74,8 +60,8 @@
       "processor_type": "minecraft:capped",
       "limit": {
         "type": "minecraft:uniform",
-        "min_inclusive": 16,
-        "max_inclusive": 35
+        "min_inclusive": 6,
+        "max_inclusive": 12
       },
       "delegate": {
         "processor_type": "minecraft:rule",
@@ -86,7 +72,39 @@
             },
             "input_predicate": {
               "predicate_type": "minecraft:block_match",
-              "block": "minecraft:dirt"
+              "block": "minecraft:sand"
+            },
+            "output_state": {
+              "Name": "minecraft:suspicious_sand",
+              "Properties": {
+                "dusted": "0"
+              }
+            },
+            "block_entity_modifier": {
+              "type": "minecraft:append_loot",
+              "loot_table": "stellarity:shipwreck/archaeology/dunes/rare"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "processor_type": "minecraft:capped",
+      "limit": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 10,
+        "max_inclusive": 18
+      },
+      "delegate": {
+        "processor_type": "minecraft:rule",
+        "rules": [
+          {
+            "location_predicate": {
+              "predicate_type": "minecraft:always_true"
+            },
+            "input_predicate": {
+              "predicate_type": "minecraft:block_match",
+              "block": "minecraft:sand"
             },
             "output_state": {
               "Name": "minecraft:suspicious_sand",
@@ -106,8 +124,8 @@
       "processor_type": "minecraft:capped",
       "limit": {
         "type": "minecraft:uniform",
-        "min_inclusive": 8,
-        "max_inclusive": 15
+        "min_inclusive": 6,
+        "max_inclusive": 12
       },
       "delegate": {
         "processor_type": "minecraft:rule",
@@ -118,10 +136,10 @@
             },
             "input_predicate": {
               "predicate_type": "minecraft:block_match",
-              "block": "minecraft:dirt"
+              "block": "minecraft:gravel"
             },
             "output_state": {
-              "Name": "minecraft:suspicious_sand",
+              "Name": "minecraft:suspicious_gravel",
               "Properties": {
                 "dusted": "0"
               }
@@ -133,6 +151,46 @@
           }
         ]
       }
+    },
+    {
+      "processor_type": "minecraft:capped",
+      "limit": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 10,
+        "max_inclusive": 18
+      },
+      "delegate": {
+        "processor_type": "minecraft:rule",
+        "rules": [
+          {
+            "location_predicate": {
+              "predicate_type": "minecraft:always_true"
+            },
+            "input_predicate": {
+              "predicate_type": "minecraft:block_match",
+              "block": "minecraft:gravel"
+            },
+            "output_state": {
+              "Name": "minecraft:suspicious_gravel",
+              "Properties": {
+                "dusted": "0"
+              }
+            },
+            "block_entity_modifier": {
+              "type": "minecraft:append_loot",
+              "loot_table": "stellarity:shipwreck/archaeology/dunes/common"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "processor_type": "minecraft:block_ignore",
+      "blocks": [
+        {
+          "Name": "minecraft:structure_void"
+        }
+      ]
     }
   ]
 }
