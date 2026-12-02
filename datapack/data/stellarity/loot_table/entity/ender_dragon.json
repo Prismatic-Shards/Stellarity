@@ -6,6 +6,15 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
+          "value": "minecraft:entities/ender_dragon"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
           "value": "stellarity:item/trinket/life_crystal",
           "condition": {
             "type": "int_value_check",
