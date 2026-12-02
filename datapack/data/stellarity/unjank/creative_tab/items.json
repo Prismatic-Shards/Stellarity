@@ -1,0 +1,22 @@
+{
+  "title": "Stellarity",
+  "icon": {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:item_model": "stellarity:dragonblade"
+    }
+  },
+  "items": [
+    "stellarity:blocks",
+    "stellarity:armor",
+    "stellarity:weapons",
+    "stellarity:tools",
+    "stellarity:spellbooks",
+    "stellarity:material",
+    "stellarity:music_disc",
+    "stellarity:food/fish",
+    "stellarity:food/food",
+    "stellarity:food/potion",
+    "stellarity:spawn_egg"
+  ]
+}

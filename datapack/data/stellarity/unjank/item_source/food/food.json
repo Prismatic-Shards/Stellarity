@@ -1,0 +1,62 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/candied_chorus_fruit"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fried_chorus_fruit"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/golden_chorus_fruit"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/chorus_pie"
+    },
+    {
+    
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/shepherd_pie"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/chorus_stew"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/enderman_flesh"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/frozen_carpaccio"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/grilled_enderman_flesh"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/loaf_of_plenty"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/pho"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/sushi"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/prismatic_sushi"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/shulker_body"
+    }
+  ]
+}

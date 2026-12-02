@@ -1,0 +1,33 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/tool/shulker_sword"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/tool/shulker_axe"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/tool/shulker_spear"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/tool/shulker_pickaxe"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/tool/shulker_shovel"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/tool/shulker_hoe"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/tool/fisher_of_voids"
+    }
+  ]
+}

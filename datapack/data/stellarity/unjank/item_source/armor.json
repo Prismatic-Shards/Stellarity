@@ -1,0 +1,85 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/champion/helmet"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/champion/chestplate"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/champion/leggings"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/champion/boots"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/floral/helmet"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/floral/chestplate"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/floral/leggings"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/floral/boots"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/hallowed/helmet"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/hallowed/chestplate"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/hallowed/leggings"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/hallowed/boots"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/shulker/helmet"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/shulker/chestplate"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/shulker/leggings"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/shulker/boots"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/reinforced_horse_armor"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/elytra/dragon_wings"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/elytra/empress_wings"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/armor/elytra/phantom_wings"
+    }
+  ]
+}

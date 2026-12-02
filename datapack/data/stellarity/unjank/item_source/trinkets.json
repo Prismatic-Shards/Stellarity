@@ -1,0 +1,85 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/copper_elektra_shield"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/crest_of_the_end"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/starstruck_shield"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/void_pendant"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/void_pendant/amethyst"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/void_pendant/copper"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/void_pendant/diamond"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/void_pendant/emerald"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/void_pendant/gold"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/void_pendant/iron"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/void_pendant/lapis"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/void_pendant/netherite"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/void_pendant/quartz"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/enderman_hand"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/duskberry"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/life_crystal"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/prismatic_pearl"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/radiant_jewel"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/satchel_of_voids"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/trinket/soaring_insignia"
+    }
+  ]
+}

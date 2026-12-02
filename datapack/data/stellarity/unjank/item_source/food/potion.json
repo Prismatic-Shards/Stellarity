@@ -1,0 +1,117 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/chorus_juice"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/amarene"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/blind_rage_potion"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/blind_rage_potion_ext"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/endurance_potion"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/endurance_potion_ext"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/endurance_potion_ii"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/entanglement_potion"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/entanglement_potion_ext"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/entanglement_potion_ii"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/frost_cloud_potion"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/hellfire_treader_potion"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/hellfire_treader_potion_ext"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/hellfire_treader_potion_ii"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/lifeforce_potion"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/lifeforce_potion_ext"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/lifeforce_potion_ii"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/luck_potion"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/poseidons_nectar"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/red_potion"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/regeneraga"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/regeneraga_ext"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/regeneraga_ii"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/royal_jelly"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/royal_jelly_ii"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/spelunker_potion"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/spelunker_potion_ext"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/potion/spelunker_potion_ii"
+    }
+  ]
+}

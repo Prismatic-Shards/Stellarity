@@ -1,0 +1,57 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/amethyst_budfish"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/bubblefish"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/crimson_tigerfish"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/crystal_heartfish"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/ender_koi"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/flarefin_koi"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/fleshy_piranha"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/frost_minnow"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/goosh"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/overgrown_cod"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/potassifish"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/prismite"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/food/fish/pufferfish"
+    }
+  ]
+}

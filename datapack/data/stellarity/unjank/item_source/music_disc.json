@@ -1,0 +1,17 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/music_disc/deviants_light_music_box"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/music_disc/fires_of_hokkai"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "stellarity:item/music_disc/precipice_stereo"
+    }
+  ]
+}
