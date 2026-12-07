@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/trinket/life_crystal",
+  "after": {
+    "items": "minecraft:lead"
+  }
+}

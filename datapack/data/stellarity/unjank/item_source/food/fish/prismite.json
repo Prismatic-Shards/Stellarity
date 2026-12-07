@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/fish/prismite",
+  "after": {
+    "items": "minecraft:tropical_fish"
+  }
+}

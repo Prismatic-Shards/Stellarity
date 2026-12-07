@@ -6,7 +6,7 @@ issueTrackerURL = "http://discord.prismaticshards.xyz"
 
 [[mods]]
 modId = "stellarity"
-version = "6.0.1"
+version = "6.1.0"
 displayName = "Stellarity"
 displayURL = "https://modrinth.com/datapack/stellarity"
 description = '''
@@ -28,6 +28,6 @@ side = "BOTH"
 [[dependencies.stellarity]]
 modId = "minecraft"
 mandatory = true
-versionRange = "[1.21.11,26.3]"
+versionRange = "[26.3,26.4]"
 ordering = "NONE"
 side = "BOTH"

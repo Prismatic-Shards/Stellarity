@@ -73,6 +73,7 @@ execute unless score #stellarity.config stellarity.config.enable_phantom_wings m
 execute unless score #stellarity.config stellarity.config.enable_dragon_wings matches ..2147483647 run scoreboard players set #stellarity.config stellarity.config.enable_dragon_wings 1
 execute unless score #stellarity.config stellarity.config.enable_empress_wings matches ..2147483647 run scoreboard players set #stellarity.config stellarity.config.enable_empress_wings 1
 execute unless score #stellarity.config stellarity.config.enable_reinforced_horse_armor matches ..2147483647 run scoreboard players set #stellarity.config stellarity.config.enable_reinforced_horse_armor 1
+execute unless score #stellarity.config stellarity.config.enable_reinforced_nautilus_armor matches ..2147483647 run scoreboard players set #stellarity.config stellarity.config.enable_reinforced_nautilus_armor 1
 
 execute unless score #stellarity.config stellarity.config.enable_music_discs matches ..2147483647 run scoreboard players set #stellarity.config stellarity.config.enable_music_discs 1
 

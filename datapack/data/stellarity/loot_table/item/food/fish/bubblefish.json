@@ -6,14 +6,19 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:pufferfish",
+          "name": "minecraft:poisonous_potato",
           "modifier": [
             {
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "stellarity:bubblefish",
                 "minecraft:custom_data": {
-                  "stellarity:item": "bubblefish"
+                  "stellarity:item": "bubblefish",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:item_name": {
                   "translate": "item.stellarity.bubblefish"

@@ -1,9 +1,17 @@
 {
   "asset_id": "stellarity:scheme",
-  "author": {
-    "color": "gray",
-    "translate": "painting.stellarity.scheme.author"
-  },
+  "author": [
+    {
+      "color": "gray",
+      "translate": "painting.stellarity.scheme.author"
+    },
+    {
+      "translate": "Stellarity",
+      "color": "#eaa7ff",
+      "font": "stellarity:tooltip",
+      "italic": false
+    }
+  ],
   "height": 3,
   "width": 3,
   "title": {

@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/trinket/void_pendant/netherite",
+  "after": {
+    "items": "minecraft:milk_bucket"
+  }
+}

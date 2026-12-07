@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/ingredients/ender_egg",
+  "after": {
+    "items": "minecraft:blue_egg"
+  }
+}

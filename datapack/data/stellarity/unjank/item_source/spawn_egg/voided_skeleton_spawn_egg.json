@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/spawn_egg/voided_skeleton",
+  "after": {
+    "items": "minecraft:stray_spawn_egg"
+  }
+}

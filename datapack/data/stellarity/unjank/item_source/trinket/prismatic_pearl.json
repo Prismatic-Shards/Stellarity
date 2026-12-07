@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/trinket/prismatic_pearl",
+  "after": {
+    "items": "minecraft:ender_eye"
+  }
+}

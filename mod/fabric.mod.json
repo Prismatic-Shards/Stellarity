@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "stellarity",
-  "version": "6.0.1",
+  "version": "6.1.0",
   "name": "Stellarity",
   "description": "Extreme rehaul and expansion of The End! 'We have End Update at home.'",
   "authors": ["kohara"],
@@ -27,6 +27,11 @@
   "environment": "*",
   "depends": {
     "fabric-resource-loader-v0": "*"
+  },
+  "suggests": {
+    "unjank" : "*",
+    "entity_texture_features" : "*",
+    "entity_model_features" : "*"
   },
   "custom": {
     "modmenu": {

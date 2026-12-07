@@ -19,6 +19,7 @@
                   "color": "yellow",
                   "italic": false
                 },
+                "minecraft:item_model": "stellarity:royal_jelly",
                 "consumable": {
                   "consume_seconds": 1.5,
                   "on_consume_effects": [

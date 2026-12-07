@@ -1,9 +1,17 @@
 {
   "asset_id": "stellarity:dragonblade",
-  "author": {
-    "color": "gray",
-    "translate": "painting.stellarity.dragonblade.author"
-  },
+  "author": [
+    {
+      "color": "gray",
+      "translate": "painting.stellarity.dragonblade.author"
+    },
+    {
+      "translate": "Stellarity",
+      "color": "#eaa7ff",
+      "font": "stellarity:tooltip",
+      "italic": false
+    }
+  ],
   "height": 2,
   "width": 2,
   "title": {

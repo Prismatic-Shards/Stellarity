@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/fish/crimson_tigerfish",
+  "after": {
+    "items": "minecraft:tropical_fish"
+  }
+}

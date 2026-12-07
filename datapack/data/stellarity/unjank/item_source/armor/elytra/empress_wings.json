@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/armor/elytra/empress_wings",
+  "after": {
+    "items": "minecraft:elytra"
+  }
+}

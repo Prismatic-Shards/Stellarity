@@ -12,7 +12,12 @@
               "components": {
                 "minecraft:item_model": "stellarity:shepherd_pie",
                 "minecraft:custom_data": {
-                  "stellarity:item": "shepherd_pie"
+                  "stellarity:item": "shepherd_pie",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:food": {
                   "nutrition": 20,

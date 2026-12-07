@@ -2,7 +2,6 @@
   "sea_level": 0,
   "disable_mob_generation": false,
   "legacy_random_source": false,
-  "default_block": "minecraft:end_stone",
   "default_fluid": "minecraft:air",
   "noise": {
     "min_y": 0,

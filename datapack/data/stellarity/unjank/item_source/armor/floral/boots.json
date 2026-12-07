@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/armor/floral/boots",
+  "after": {
+    "items": "minecraft:netherite_boots"
+  }
+}

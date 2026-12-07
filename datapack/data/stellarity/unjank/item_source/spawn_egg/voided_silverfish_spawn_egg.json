@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/spawn_egg/voided_silverfish",
+  "after": {
+    "items": "minecraft:silverfish_spawn_egg"
+  }
+}

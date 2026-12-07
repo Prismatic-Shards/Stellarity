@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "stellarity:item/hallowed_leggings",
+        "layer1": "stellarity:trims/items/hallowed/leggings_trim_redstone"
+    }
+}

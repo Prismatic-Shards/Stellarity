@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/tool/shulker_shovel",
+  "after": {
+    "items": "minecraft:netherite_hoe"
+  }
+}

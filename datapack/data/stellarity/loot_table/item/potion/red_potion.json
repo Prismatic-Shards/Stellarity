@@ -92,6 +92,7 @@
                     }
                   ]
                 },
+                "minecraft:item_model": "stellarity:red_potion",
                 "tooltip_display": {
                   "hidden_components": [
                     "potion_contents",

@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/trinket/enderman_hand",
+  "after": {
+    "items": "minecraft:lead"
+  }
+}

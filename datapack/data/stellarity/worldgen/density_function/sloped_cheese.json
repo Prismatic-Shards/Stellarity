@@ -5,9 +5,19 @@
     "type": "minecraft:add",
     "left": -0.2,
     "right": {
-      "cell_size_xz": 4,
-      "cell_size_y": 8,
-      "type": "minecraft:interpolated",
+      "x": {
+        "cell_size": 4,
+        "mode": "interpolate_linear"
+      },
+      "y": {
+        "cell_size": 8,
+        "mode": "interpolate_linear"
+      },
+      "z": {
+        "cell_size": 4,
+        "mode": "interpolate_linear"
+      },
+      "type": "minecraft:upscale",
       "input": {
         "type": "minecraft:blend_density",
         "input": {

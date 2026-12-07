@@ -110,3 +110,16 @@
   if entity @e[type=item,distance=..1.5,tag=stellarity.altar_of_the_accursed.minecraft.cherry_leaves,scores={stellarity.altar_of_the_accursed.count=8},tag=!stellarity.altar_of_the_accursed.skip] \
   run function stellarity:mechanic/altar_of_the_accursed/crafting/macro/check_scoreboards {scoreboard:"enable_floral_armor", macro:"craft_weapon", loot:"stellarity:item/armor/floral/boots", parent:"minecraft.netherite_boots"}
 
+# Reinforced Horse Armor
+  execute if score @s stellarity.misc matches 3 \
+  if entity @e[type=item,distance=..1.5,tag=stellarity.altar_of_the_accursed.stellarity.enderite_smithing_template,scores={stellarity.altar_of_the_accursed.count=1},tag=!stellarity.altar_of_the_accursed.skip] \
+  if entity @e[type=item,distance=..1.5,tag=stellarity.altar_of_the_accursed.minecraft.netherite_horse_armor,scores={stellarity.altar_of_the_accursed.count=1},tag=!stellarity.altar_of_the_accursed.skip] \
+  if entity @e[type=item,distance=..1.5,tag=stellarity.altar_of_the_accursed.minecraft.shulker_shell,scores={stellarity.altar_of_the_accursed.count=4},tag=!stellarity.altar_of_the_accursed.skip] \
+  run function stellarity:mechanic/altar_of_the_accursed/crafting/macro/check_scoreboards {scoreboard:"enable_reinforced_horse_armor", macro:"craft_weapon", loot:"stellarity:item/armor/reinforced_horse_armor", parent:"minecraft.netherite_horse_armor"}
+
+# Reinforced Nautilus Armor
+  execute if score @s stellarity.misc matches 3 \
+  if entity @e[type=item,distance=..1.5,tag=stellarity.altar_of_the_accursed.stellarity.enderite_smithing_template,scores={stellarity.altar_of_the_accursed.count=1},tag=!stellarity.altar_of_the_accursed.skip] \
+  if entity @e[type=item,distance=..1.5,tag=stellarity.altar_of_the_accursed.minecraft.netherite_nautilus_armor,scores={stellarity.altar_of_the_accursed.count=1},tag=!stellarity.altar_of_the_accursed.skip] \
+  if entity @e[type=item,distance=..1.5,tag=stellarity.altar_of_the_accursed.minecraft.shulker_shell,scores={stellarity.altar_of_the_accursed.count=4},tag=!stellarity.altar_of_the_accursed.skip] \
+  run function stellarity:mechanic/altar_of_the_accursed/crafting/macro/check_scoreboards {scoreboard:"enable_reinforced_nautilus_armor", macro:"craft_weapon", loot:"stellarity:item/armor/reinforced_nautilus_armor", parent:"minecraft.netherite_nautilus_armor"}

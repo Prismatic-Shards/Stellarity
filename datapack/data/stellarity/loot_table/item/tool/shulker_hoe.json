@@ -31,7 +31,12 @@
               "components": {
                 "minecraft:item_model": "stellarity:shulker_hoe",
                 "minecraft:custom_data": {
-                  "stellarity:item": "shulker_hoe"
+                  "stellarity:item": "shulker_hoe",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:max_damage": 2701,
                 "minecraft:item_name": {

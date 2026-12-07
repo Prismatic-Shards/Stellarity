@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/grilled_enderman_flesh",
+  "after": {
+    "items": "minecraft:rotten_flesh"
+  }
+}

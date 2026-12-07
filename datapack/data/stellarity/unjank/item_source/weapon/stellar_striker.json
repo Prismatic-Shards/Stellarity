@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/weapon/stellar_striker",
+  "after": {
+    "items": "minecraft:mace"
+  }
+}

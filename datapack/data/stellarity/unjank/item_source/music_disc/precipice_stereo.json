@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/music_disc/precipice_stereo",
+  "after": {
+    "items": "minecraft:music_disc_precipice"
+  }
+}

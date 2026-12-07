@@ -1,0 +1,12 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/potion/poseidons_nectar",
+  "after": {
+    "items": "minecraft:potion",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:awkward"
+      }
+    } 
+  }
+}

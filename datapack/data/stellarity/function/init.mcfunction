@@ -106,6 +106,7 @@
       scoreboard objectives add stellarity.config.enable_empress_wings dummy
       scoreboard objectives add stellarity.config.enable_dragon_wings dummy
       scoreboard objectives add stellarity.config.enable_reinforced_horse_armor dummy
+      scoreboard objectives add stellarity.config.enable_reinforced_nautilus_armor dummy
 
       scoreboard objectives add stellarity.config.enable_music_discs dummy
 

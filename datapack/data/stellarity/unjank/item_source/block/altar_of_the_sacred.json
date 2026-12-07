@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:block/altar_of_the_sacred",
+  "after": {
+    "items": "minecraft:bell"
+  }
+}

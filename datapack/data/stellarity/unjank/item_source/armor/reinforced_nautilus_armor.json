@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/armor/reinforced_nautilus_armor",
+  "after": {
+    "items": "minecraft:netherite_nautilus_armor"
+  }
+}

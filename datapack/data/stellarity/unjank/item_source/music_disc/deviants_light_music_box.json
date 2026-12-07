@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/music_disc/deviants_light_music_box",
+  "after": {
+    "items": "minecraft:music_disc_5"
+  }
+}

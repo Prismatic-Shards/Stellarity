@@ -1,6 +1,6 @@
 {
   "pack": {
-    "pack_format": 88,
+    "pack_format": 104,
     "description": [
       {
         "translate": "stellarity.resource_pack",
@@ -13,30 +13,32 @@
         "color": "gold"
       }
     ],
-    "min_format": 75,
-    "max_format": [97,1]
+    "min_format": 97,
+    "max_format": [104,1]
   },
   "overlays": {
     "entries": [
       {
-        "directory": "overlay_assets_1_21_11",
-        "min_format": 75,
-        "max_format": 75
-      },
-      {
-        "directory": "overlay_assets_26_1",
-        "min_format": 84,
-        "max_format": 84
-      },
-      {
-        "directory": "overlay_assets_26_2",
-        "min_format": 88,
-        "max_format": 88
-      },
-      {
         "directory": "overlay_assets_26_3",
-        "min_format": 97,
-        "max_format": 97
+        "min_format": [
+          97,
+          1
+        ],
+        "max_format": [
+          97,
+          1
+        ]
+      },
+      {
+        "directory": "overlay_assets_26_4",
+        "min_format": [
+          104,
+          1
+        ],
+        "max_format": [
+          104,
+          1
+        ]
       }
     ]
   }

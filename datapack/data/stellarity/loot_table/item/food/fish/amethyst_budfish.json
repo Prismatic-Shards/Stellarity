@@ -6,14 +6,19 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:cooked_cod",
+          "name": "minecraft:poisonous_potato",
           "modifier": [
             {
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "stellarity:amethyst_budfish",
                 "minecraft:custom_data": {
-                  "stellarity:item": "amethyst_budfish"
+                  "stellarity:item": "amethyst_budfish",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:item_name": {
                   "translate": "item.stellarity.amethyst_budfish"

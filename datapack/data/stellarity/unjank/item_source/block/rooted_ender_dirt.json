@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:block/rooted_ender_dirt",
+  "after": {
+    "items": "minecraft:rooted_dirt"
+  }
+}

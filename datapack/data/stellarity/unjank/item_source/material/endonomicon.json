@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/book/endonomicon",
+  "after": {
+    "items": "minecraft:map"
+  }
+}

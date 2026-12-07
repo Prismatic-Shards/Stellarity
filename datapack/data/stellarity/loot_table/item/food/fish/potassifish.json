@@ -6,14 +6,19 @@
             "entries": [
                 {
                     "type": "minecraft:item",
-                    "name": "minecraft:tropical_fish",
+                    "name": "minecraft:poisonous_potato",
                     "modifier": [
                         {
                             "type": "minecraft:set_components",
                             "components": {
                                 "minecraft:item_model": "stellarity:potassifish",
                                 "minecraft:custom_data": {
-                                    "stellarity:item": "potassifish"
+                                    "stellarity:item": "potassifish",
+                                    "smithed": {
+                                        "ignore": {
+                                            "functionality": true
+                                        }
+                                    }
                                 },
                                 "minecraft:item_name": {
                                     "translate": "item.stellarity.potassifish"

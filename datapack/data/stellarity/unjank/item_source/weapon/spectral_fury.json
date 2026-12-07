@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/weapon/spectral_fury",
+  "after": {
+    "items": "minecraft:bow"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/suspicious_stew/absorption",
+  "after": {
+    "items": "minecraft:suspicious_stew"
+  }
+}

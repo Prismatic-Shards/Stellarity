@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/sushi",
+  "after": {
+    "items": "minecraft:cooked_rabbit"
+  }
+}

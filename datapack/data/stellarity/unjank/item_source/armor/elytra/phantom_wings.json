@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/armor/elytra/phantom_wings",
+  "after": {
+    "items": "minecraft:ender_eye"
+  }
+}

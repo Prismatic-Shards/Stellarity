@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/tool/shulker_sword",
+  "after": {
+    "items": "minecraft:netherite_sword"
+  }
+}

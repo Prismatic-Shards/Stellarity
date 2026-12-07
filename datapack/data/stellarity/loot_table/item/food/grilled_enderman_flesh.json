@@ -12,7 +12,12 @@
               "components": {
                 "minecraft:item_model": "stellarity:grilled_enderman_flesh",
                 "minecraft:custom_data": {
-                  "stellarity:item": "grilled_enderman_flesh"
+                  "stellarity:item": "grilled_enderman_flesh",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:food": {
                   "nutrition": 6,

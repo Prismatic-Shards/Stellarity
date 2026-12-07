@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/armor/shulker/leggings",
+  "after": {
+    "items": "minecraft:netherite_boots"
+  }
+}

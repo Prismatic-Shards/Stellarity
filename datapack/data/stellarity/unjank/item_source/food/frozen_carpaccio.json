@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/frozen_carpaccio",
+  "after": {
+    "items": "minecraft:rotten_flesh"
+  }
+}

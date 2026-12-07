@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/spellbook/book_of_jinx",
+  "after": {
+    "items": "minecraft:milk_bucket"
+  }
+}

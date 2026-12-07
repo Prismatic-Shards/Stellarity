@@ -57,7 +57,8 @@
                   "nutrition": 6,
                   "saturation": 3.6,
                   "can_always_eat": true
-                }
+                },
+                "minecraft:item_model": "stellarity:royal_jelly"
               }
             },
             {

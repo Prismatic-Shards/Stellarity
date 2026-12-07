@@ -12,7 +12,12 @@
               "components": {
                 "minecraft:item_model": "stellarity:shulker_body",
                 "minecraft:custom_data": {
-                  "stellarity:item": "shulker_body"
+                  "stellarity:item": "shulker_body",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:food": {
                   "nutrition": 4,

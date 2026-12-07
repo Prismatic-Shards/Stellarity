@@ -1,0 +1,10 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/fish/flarefin_koi",
+  "after": {
+    "items": [
+      "minecraft:tropical_fish",
+      "minecraft:blaze_powder"
+    ]
+  }
+}

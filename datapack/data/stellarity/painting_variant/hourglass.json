@@ -1,9 +1,17 @@
 {
   "asset_id": "stellarity:hourglass",
-  "author": {
-    "color": "gray",
-    "translate": "painting.stellarity.hourglass.author"
-  },
+  "author": [
+    {
+      "color": "gray",
+      "translate": "painting.stellarity.hourglass.author"
+    },
+    {
+      "translate": "Stellarity",
+      "color": "#eaa7ff",
+      "font": "stellarity:tooltip",
+      "italic": false
+    }
+  ],
   "height": 1,
   "width": 2,
   "title": {
