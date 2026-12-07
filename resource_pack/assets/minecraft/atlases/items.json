@@ -36,7 +36,11 @@
         "stellarity:trims/items/hallowed/helmet_trim",
         "stellarity:trims/items/hallowed/chestplate_trim",
         "stellarity:trims/items/hallowed/leggings_trim",
-        "stellarity:trims/items/hallowed/boots_trim"
+        "stellarity:trims/items/hallowed/boots_trim",
+        "stellarity:trims/items/floral/helmet_trim",
+        "stellarity:trims/items/floral/chestplate_trim",
+        "stellarity:trims/items/floral/leggings_trim",
+        "stellarity:trims/items/floral/boots_trim"
       ]
     }
   ]

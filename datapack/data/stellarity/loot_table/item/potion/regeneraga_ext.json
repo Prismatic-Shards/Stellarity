@@ -10,6 +10,7 @@
             {
               "type": "minecraft:set_components",
               "components": {
+                "minecraft:item_model": "stellarity:regeneraga",
                 "minecraft:potion_contents": {
                   "custom_color": 16121975,
                   "custom_effects": [
