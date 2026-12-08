@@ -1,99 +1,119 @@
 {
   "type": "minecraft:add",
   "left": {
-    "type": "minecraft:max",
-    "left": {
-      "type": "minecraft:min",
-      "left": {
-        "type": "minecraft:squeeze",
-        "input": {
-          "type": "minecraft:mul",
-          "left": 0.64,
-          "right": {
-            "cell_size_xz": 4,
-            "cell_size_y": 8,
-            "type": "minecraft:interpolated",
+    "type": "minecraft:lerp",
+    "alpha": {
+      "type": "minecraft:spline",
+      "spline": {
+        "coordinate": "nullscape:distance_from_origin",
+        "points": [
+          {
+            "location": 200,
+            "derivative": 0,
+            "value": 0
+          },
+          {
+            "location": 950,
+            "derivative": 0,
+            "value": 0
+          },
+          {
+            "location": 1050,
+            "derivative": 0,
+            "value": 1
+          }
+        ]
+      }
+    },
+    "first": {
+      "input": "stellarity:main_island/island",
+      "type": "minecraft:upscale",
+      "x": {
+        "cell_size": 8,
+        "mode": "interpolate_linear"
+      },
+      "y": {
+        "cell_size": 4,
+        "mode": "interpolate_linear"
+      },
+      "z": {
+        "cell_size": 8,
+        "mode": "interpolate_linear"
+      }
+    },
+    "second": {
+      "type": "minecraft:squeeze",
+      "input": {
+        "type": "minecraft:mul",
+        "left": 0.64,
+        "right": {
+          "type": "minecraft:upscale",
+          "x": {
+            "cell_size": 8,
+            "mode": "interpolate_linear"
+          },
+          "y": {
+            "cell_size": 4,
+            "mode": "interpolate_linear"
+          },
+          "z": {
+            "cell_size": 8,
+            "mode": "interpolate_linear"
+          },
+          "input": {
+            "type": "minecraft:blend_density",
             "input": {
-              "type": "minecraft:blend_density",
-              "input": {
-                "type": "minecraft:add",
+              "type": "minecraft:sub",
+              "left": {
+                "type": "minecraft:mul",
                 "left": {
-                  "type": "minecraft:mul",
-                  "left": {
-                    "type": "minecraft:gradient",
-                    "axis": "y",
-                    "from_coordinate": 4,
-                    "to_coordinate": 32,
-                    "from_value": 0,
-                    "to_value": 1
-                  },
-                  "right": {
-                    "type": "minecraft:add",
-                    "left": {
-                      "type": "minecraft:add",
-                      "left": {
-                        "type": "minecraft:mul",
-                        "left": {
-                          "type": "minecraft:gradient",
-                          "axis": "y",
-                          "from_coordinate": 256,
-                          "to_coordinate": 300,
-                          "from_value": 1,
-                          "to_value": 0
-                        },
-                        "right": {
-                          "type": "minecraft:add",
-                          "left": {
-                            "type": "minecraft:range_choice",
-                            "input": "nullscape:sloped_cheese",
-                            "min_inclusive": -1000000,
-                            "max_exclusive": 1.5625,
-                            "when_in_range": "nullscape:sloped_cheese",
-                            "when_out_of_range": "nullscape:sloped_cheese"
-                          },
-                          "right": 10
-                        }
-                      },
-                      "right": -10
-                    },
-                    "right": 0.234375
-                  }
+                  "type": "minecraft:gradient",
+                  "from_coordinate": 4,
+                  "to_coordinate": 32,
+                  "from_value": 0,
+                  "to_value": 1,
+                  "axis": "y",
+                  "tiling": "clamp_to_edge"
                 },
-                "right": -0.234375
-              }
+                "right": {
+                  "type": "minecraft:add",
+                  "left": {
+                    "type": "minecraft:sub",
+                    "left": {
+                      "type": "minecraft:mul",
+                      "left": {
+                        "type": "minecraft:gradient",
+                        "from_coordinate": 256,
+                        "to_coordinate": 304,
+                        "from_value": 1,
+                        "to_value": 0,
+                        "axis": "y",
+                        "tiling": "clamp_to_edge"
+                      },
+                      "right": {
+                        "type": "minecraft:add",
+                        "left": "nullscape:sloped_cheese",
+                        "right": 0.5
+                      }
+                    },
+                    "right": 0.5
+                  },
+                  "right": 0.234375
+                }
+              },
+              "right": 0.234375
             }
           }
         }
-      },
-      "right": {
-        "type": "minecraft:min",
-        "left": "nullscape:porosity/cheese",
-        "right": {
-          "type": "minecraft:min",
-          "left": "nullscape:brittleness/shatter",
-          "right": {
-            "type": "minecraft:interpolated",
-            "cell_size_xz": 4,
-            "cell_size_y": 8,
-            "input": "nullscape:void/void_gauntlet"
-          }
-        }
       }
-    },
-    "right": {
-      "type": "minecraft:mul",
-      "left": {
-        "type": "minecraft:gradient",
-        "axis": "y",
-        "from_coordinate": 40,
-        "to_coordinate": 60,
-        "from_value": 1,
-        "to_value": 0
-      },
-      "right": "nullscape:island/island"
     }
   },
   "right": {
-    "type": "minecraft:beardifier"
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:beardifier"
+    },
+    "min": -0.15,
+    "max": 1.0
   }
 }

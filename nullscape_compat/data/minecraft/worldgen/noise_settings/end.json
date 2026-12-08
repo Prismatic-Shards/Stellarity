@@ -2,9 +2,6 @@
   "sea_level": 0,
   "disable_mob_generation": true,
   "legacy_random_source": false,
-  "default_block": {
-    "id": "minecraft:end_stone"
-  },
   "default_fluid": {
     "id": "minecraft:air"
   },

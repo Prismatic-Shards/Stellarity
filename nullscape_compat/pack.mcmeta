@@ -1,9 +1,9 @@
 {
   "id": "stellarity_nullscape_compat",
   "pack": {
-    "pack_format": 107,
-    "max_format": [107, 1],
-    "min_format": [94, 1],
+    "pack_format": 128,
+    "max_format": [128, 1],
+    "min_format": [121, 0],
     "description": [
       {
         "text": "Nullscape x Stellarity",
@@ -13,6 +13,21 @@
       {
         "text": "Stellascape. Nullarity. Whatever",
         "color": "white"
+      }
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "overlay_26_3",
+        "min_format": [
+          121,
+          0
+        ],
+        "max_format": [
+          121,
+          1
+        ]
       }
     ]
   }
