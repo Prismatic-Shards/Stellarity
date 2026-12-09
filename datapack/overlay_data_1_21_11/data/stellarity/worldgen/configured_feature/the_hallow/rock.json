@@ -3,9 +3,6 @@
   "config": {
     "state": {
       "Name": "minecraft:diorite"
-    },
-    "can_place_on": {
-      "type": "minecraft:true"
     }
   }
 }

@@ -1,6 +1,4 @@
 {
   "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "stellarity:item/sandstorm_trident"
-  }
+  "textures": { "layer0": "stellarity:item/sandstorm_trident" }
 }

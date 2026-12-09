@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 2,
-	"type": "single-sprite-square-textured",
+	"type": "square-textured",
 	"texture": "stellarity:sky/end.png",
 	"blend": {
 		"type": "alpha"
@@ -62,6 +62,6 @@
 		"moon": "minecraft:textures/environment/moon_phases.png",
 		"showSun": false,
 		"showMoon": false,
-		"showStars": false
+		"showStars": true
 	}
 }

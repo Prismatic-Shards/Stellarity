@@ -1,7 +1,3 @@
 {
-  "values": [
-    "stellarity:kaleidoscope",
-    "stellarity:radiant_kaleidoscope",
-    "stellarity:radiant_kaleidoscope_crush"
-  ]
+  "values": ["stellarity:kaleidoscope"]
 }

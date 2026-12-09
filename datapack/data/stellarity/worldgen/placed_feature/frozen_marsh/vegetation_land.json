@@ -46,9 +46,7 @@
               0
             ],
             "blocks": [
-              "minecraft:snow_block",
-              "minecraft:packed_ice",
-              "minecraft:blue_ice"
+              "minecraft:snow_block"
             ]
           },
           {
@@ -59,9 +57,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "minecraft:biome"
     }
   ]
 }

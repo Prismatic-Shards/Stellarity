@@ -18,12 +18,7 @@
               0
             ],
             "blocks": [
-              "minecraft:snow_block",
-              "minecraft:coarse_dirt",
-              "minecraft:dirt",
-              "minecraft:rooted_dirt",
-              "minecraft:packed_ice",
-              "minecraft:blue_ice"
+              "minecraft:snow_block"
             ]
           }
         ]
@@ -70,12 +65,7 @@
               0
             ],
             "blocks": [
-              "minecraft:snow_block",
-              "minecraft:coarse_dirt",
-              "minecraft:dirt",
-              "minecraft:rooted_dirt",
-              "minecraft:packed_ice",
-              "minecraft:blue_ice"
+              "minecraft:snow_block"
             ]
           },
           {
@@ -86,9 +76,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "minecraft:biome"
     }
   ]
 }

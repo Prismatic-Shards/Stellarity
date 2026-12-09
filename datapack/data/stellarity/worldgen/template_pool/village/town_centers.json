@@ -8,7 +8,7 @@
         "projection": "rigid",
         "override_liquid_settings": "ignore_waterlogging",
         "location": "stellarity:village/town_center_1",
-        "processors": "stellarity:ignore_structure_void"
+        "processors": "minecraft:empty"
       }
     },
     {
@@ -18,7 +18,7 @@
         "projection": "rigid",
         "override_liquid_settings": "ignore_waterlogging",
         "location": "stellarity:village/town_center_2",
-        "processors": "stellarity:ignore_structure_void"
+        "processors": "minecraft:empty"
       }
     },
     {
@@ -28,7 +28,7 @@
         "projection": "rigid",
         "override_liquid_settings": "ignore_waterlogging",
         "location": "stellarity:village/town_center_3",
-        "processors": "stellarity:ignore_structure_void"
+        "processors": "minecraft:empty"
       }
     }
   ]

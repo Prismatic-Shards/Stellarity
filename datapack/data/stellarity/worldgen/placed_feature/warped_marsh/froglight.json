@@ -2,8 +2,12 @@
   "feature": "stellarity:warped_marsh/froglight",
   "placement": [
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 3
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 0,
+        "max_inclusive": 6
+      }
     },
     {
       "type": "minecraft:in_square"
@@ -13,10 +17,10 @@
       "height": {
         "type": "minecraft:uniform",
         "min_inclusive": {
-          "absolute": 40
+          "above_bottom": 40
         },
         "max_inclusive": {
-          "absolute": 70
+          "below_top": 170
         }
       }
     },

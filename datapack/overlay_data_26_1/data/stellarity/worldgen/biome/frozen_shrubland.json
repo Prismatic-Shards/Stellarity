@@ -4,22 +4,22 @@
   "has_precipitation": false,
   "creature_spawn_probability": 0,
   "attributes": {
-    "visual/sky_color": 725803,
-    "visual/fog_color": 11066076,
-    "visual/water_fog_color": 4553629,
+    "visual/sky_color": 0,
+    "visual/fog_color": 0,
+    "visual/water_fog_color": 329011,
     "audio/ambient_sounds": {
       "loop": {
-        "sound_id": "stellarity:ambient.the_end.heavenly_blessed"
+        "sound_id": "stellarity:ambient.the_end.dark"
       },
       "mood": {
-        "sound": "ambient.soul_sand_valley.mood",
-        "tick_delay": 900,
-        "block_search_extent": 6,
-        "offset": 2
+        "sound": "ambient.warped_forest.mood",
+        "tick_delay": 200,
+        "block_search_extent": 4,
+        "offset": 4
       },
       "additions": {
-        "sound": "ambient.underwater.loop.additions.rare",
-        "tick_chance": 0.01
+        "sound": "ambient.nether_wastes.additions",
+        "tick_chance": 0.011111
       }
     },
     "visual/ambient_particles": {
@@ -27,9 +27,9 @@
       "argument": [
         {
           "particle": {
-            "type": "minecraft:snowflake"
+            "type": "minecraft:white_ash"
           },
-          "probability": 0.003
+          "probability": 0.0094
         }
       ]
     }

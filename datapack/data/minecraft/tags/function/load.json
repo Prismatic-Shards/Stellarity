@@ -1,8 +1,3 @@
 {
-  "values": [
-    "kohara:load",
-    "stellarity:init",
-    "animated_java:global/on_load",
-    "stellarity_desert_scourge:setup"
-  ]
+  "values": ["kohara:load", "stellarity:init","animated_java:global/on_load"]
 }

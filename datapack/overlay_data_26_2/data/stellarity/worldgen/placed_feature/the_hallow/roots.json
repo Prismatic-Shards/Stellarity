@@ -36,7 +36,7 @@
             "blocks": [
               "minecraft:dirt",
               "minecraft:grass_block",
-              "minecraft:calcite"
+              "minecraft:snow_block"
             ]
           }
         ]
@@ -95,8 +95,7 @@
             ],
             "blocks": [
               "minecraft:dirt",
-              "minecraft:grass_block",
-              "minecraft:calcite"
+              "minecraft:grass_block"
             ]
           }
         ]

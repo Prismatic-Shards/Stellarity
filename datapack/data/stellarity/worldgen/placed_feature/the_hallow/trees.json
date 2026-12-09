@@ -3,14 +3,23 @@
   "placement": [
     {
       "type": "minecraft:count_on_every_layer",
-      "count": 4
-    },
-    {
-      "type": "minecraft:biome"
-    },
-    {
-      "type": "minecraft:surface_water_depth_filter",
-      "max_water_depth": 0
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "weight": 5,
+            "data": 2
+          },
+          {
+            "weight": 4,
+            "data": 3
+          },
+          {
+            "weight": 1,
+            "data": 5
+          }
+        ]
+      }
     },
     {
       "type": "minecraft:block_predicate_filter",
@@ -23,6 +32,9 @@
           }
         }
       }
+    },
+    {
+      "type": "minecraft:biome"
     }
   ]
 }
