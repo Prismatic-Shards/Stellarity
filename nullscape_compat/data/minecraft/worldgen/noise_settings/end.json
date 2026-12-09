@@ -10,7 +10,7 @@
   },
   "noise": {
     "min_y": 0,
-    "height": 384
+    "height": 288
   },
   "noise_router": {
     "temperature": "stellarity:climate/temperature",

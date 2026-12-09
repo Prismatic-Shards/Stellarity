@@ -1,134 +1,6 @@
 {
   "processors": [
     {
-      "processor_type": "minecraft:capped",
-      "limit": {
-        "type": "minecraft:uniform",
-        "min_inclusive": 6,
-        "max_inclusive": 12
-      },
-      "delegate": {
-        "processor_type": "minecraft:rule",
-        "rules": [
-          {
-            "location_predicate": {
-              "predicate_type": "minecraft:always_true"
-            },
-            "input_predicate": {
-              "predicate_type": "minecraft:block_match",
-              "block": "minecraft:dirt"
-            },
-            "output_state": {
-              "id": "minecraft:suspicious_sand",
-              "properties": {
-                "dusted": "0"
-              }
-            },
-            "block_entity_modifier": {
-              "type": "minecraft:append_loot",
-              "loot_table": "stellarity:shipwreck/archaeology/dunes/rare"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "processor_type": "minecraft:capped",
-      "limit": {
-        "type": "minecraft:uniform",
-        "min_inclusive": 10,
-        "max_inclusive": 18
-      },
-      "delegate": {
-        "processor_type": "minecraft:rule",
-        "rules": [
-          {
-            "location_predicate": {
-              "predicate_type": "minecraft:always_true"
-            },
-            "input_predicate": {
-              "predicate_type": "minecraft:block_match",
-              "block": "minecraft:dirt"
-            },
-            "output_state": {
-              "id": "minecraft:suspicious_sand",
-              "properties": {
-                "dusted": "0"
-              }
-            },
-            "block_entity_modifier": {
-              "type": "minecraft:append_loot",
-              "loot_table": "stellarity:shipwreck/archaeology/dunes/common"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "processor_type": "minecraft:capped",
-      "limit": {
-        "type": "minecraft:uniform",
-        "min_inclusive": 6,
-        "max_inclusive": 12
-      },
-      "delegate": {
-        "processor_type": "minecraft:rule",
-        "rules": [
-          {
-            "location_predicate": {
-              "predicate_type": "minecraft:always_true"
-            },
-            "input_predicate": {
-              "predicate_type": "minecraft:block_match",
-              "block": "minecraft:dirt"
-            },
-            "output_state": {
-              "id": "minecraft:suspicious_gravel",
-              "properties": {
-                "dusted": "0"
-              }
-            },
-            "block_entity_modifier": {
-              "type": "minecraft:append_loot",
-              "loot_table": "stellarity:shipwreck/archaeology/dunes/rare"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "processor_type": "minecraft:capped",
-      "limit": {
-        "type": "minecraft:uniform",
-        "min_inclusive": 10,
-        "max_inclusive": 18
-      },
-      "delegate": {
-        "processor_type": "minecraft:rule",
-        "rules": [
-          {
-            "location_predicate": {
-              "predicate_type": "minecraft:always_true"
-            },
-            "input_predicate": {
-              "predicate_type": "minecraft:block_match",
-              "block": "minecraft:dirt"
-            },
-            "output_state": {
-              "id": "minecraft:suspicious_gravel",
-              "properties": {
-                "dusted": "0"
-              }
-            },
-            "block_entity_modifier": {
-              "type": "minecraft:append_loot",
-              "loot_table": "stellarity:shipwreck/archaeology/dunes/common"
-            }
-          }
-        ]
-      }
-    },
-    {
       "processor_type": "minecraft:rule",
       "rules": [
         {
@@ -151,7 +23,7 @@
           "input_predicate": {
             "predicate_type": "minecraft:random_block_match",
             "block": "minecraft:dirt",
-            "probability": 0.25
+            "probability": 0.3
           },
           "output_state": {
             "id": "minecraft:coarse_dirt"
@@ -164,10 +36,10 @@
           "input_predicate": {
             "predicate_type": "minecraft:random_block_match",
             "block": "minecraft:dirt",
-            "probability": 0.35
+            "probability": 0.8
           },
           "output_state": {
-            "id": "minecraft:gravel"
+            "id": "minecraft:sand"
           }
         },
         {
@@ -175,14 +47,79 @@
             "predicate_type": "minecraft:always_true"
           },
           "input_predicate": {
-            "predicate_type": "minecraft:block_match",
-            "block": "minecraft:dirt"
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dirt",
+            "probability": 0.15
           },
           "output_state": {
-            "id": "minecraft:sand"
+            "id": "minecraft:gravel"
           }
         }
       ]
+    },
+    {
+      "processor_type": "minecraft:capped",
+      "limit": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 16,
+        "max_inclusive": 35
+      },
+      "delegate": {
+        "processor_type": "minecraft:rule",
+        "rules": [
+          {
+            "location_predicate": {
+              "predicate_type": "minecraft:always_true"
+            },
+            "input_predicate": {
+              "predicate_type": "minecraft:block_match",
+              "block": "minecraft:dirt"
+            },
+            "output_state": {
+              "id": "minecraft:suspicious_sand",
+              "properties": {
+                "dusted": "0"
+              }
+            },
+            "block_entity_modifier": {
+              "type": "minecraft:append_loot",
+              "loot_table": "stellarity:shipwreck/archaeology/dunes/common"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "processor_type": "minecraft:capped",
+      "limit": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 8,
+        "max_inclusive": 15
+      },
+      "delegate": {
+        "processor_type": "minecraft:rule",
+        "rules": [
+          {
+            "location_predicate": {
+              "predicate_type": "minecraft:always_true"
+            },
+            "input_predicate": {
+              "predicate_type": "minecraft:block_match",
+              "block": "minecraft:dirt"
+            },
+            "output_state": {
+              "id": "minecraft:suspicious_sand",
+              "properties": {
+                "dusted": "0"
+              }
+            },
+            "block_entity_modifier": {
+              "type": "minecraft:append_loot",
+              "loot_table": "stellarity:shipwreck/archaeology/dunes/rare"
+            }
+          }
+        ]
+      }
     },
     {
       "processor_type": "minecraft:block_ignore",

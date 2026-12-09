@@ -64,22 +64,19 @@
   },
   "spawn_costs": {
     "minecraft:enderman": {
-      "energy_budget": 1,
-      "charge": 0.6
+      "energy_budget": 0.4,
+      "charge": 1
     },
     "minecraft:skeleton": {
-      "energy_budget": 1,
-      "charge": 0.6
+      "energy_budget": 0.4,
+      "charge": 1
     },
     "minecraft:silverfish": {
-      "energy_budget": 1,
-      "charge": 0.6
+      "energy_budget": 0.5,
+      "charge": 1
     }
   },
-  "carvers": [
-    "stellarity:ravine",
-    "stellarity:crack"
-  ],
+  "carvers": ["stellarity:ravine", "stellarity:crack"],
   "features": [
     [
       "stellarity:global/stalactite",
@@ -96,9 +93,7 @@
     [],
     [],
     [],
-    [
-      "stellarity:frozen_spikes/ice_spikes"
-    ],
+    ["stellarity:frozen_spikes/ice_spikes"],
     [],
     [
       "stellarity:global/end_dungeon",
