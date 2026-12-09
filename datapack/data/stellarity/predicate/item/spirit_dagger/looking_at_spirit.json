@@ -2,15 +2,11 @@
   "type": "minecraft:entity_properties",
   "entity": "this",
   "predicate": {
-    "type_specific/player": {
+    "minecraft:type_specific/player": {
       "looking_at": {
-        "entity_type": "minecraft:interaction",
-        "entity_tags": {
-          "all_of": [
-            "stellarity.spirit_dagger.spirit_ready"
-          ]
-        },
-        "distance": {
+        "minecraft:entity_type": "minecraft:interaction",
+        "minecraft:nbt": "{Tags:[\"stellarity.spirit_dagger.spirit_ready\"]}",
+        "minecraft:distance": {
           "absolute": {
             "max": 70
           }
