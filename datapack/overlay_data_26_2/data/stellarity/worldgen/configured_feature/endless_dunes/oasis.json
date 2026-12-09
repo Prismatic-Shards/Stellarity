@@ -17,8 +17,8 @@
             "type": "minecraft:random_offset",
             "xz_spread": {
               "type": "minecraft:trapezoid",
-              "max": 6,
-              "min": -6,
+              "max": 12,
+              "min": -12,
               "plateau": 0
             },
             "y_spread": {
@@ -41,8 +41,8 @@
             "type": "minecraft:random_offset",
             "xz_spread": {
               "type": "minecraft:trapezoid",
-              "max": 5,
-              "min": -5,
+              "max": 11,
+              "min": -11,
               "plateau": 0
             },
             "y_spread": {
@@ -73,8 +73,8 @@
             "type": "minecraft:random_offset",
             "xz_spread": {
               "type": "minecraft:trapezoid",
-              "max": 5,
-              "min": -5,
+              "max": 8,
+              "min": -8,
               "plateau": 0
             },
             "y_spread": {
@@ -139,8 +139,8 @@
             "type": "minecraft:random_offset",
             "xz_spread": {
               "type": "minecraft:trapezoid",
-              "max": 5,
-              "min": -5,
+              "max": 11,
+              "min": -11,
               "plateau": 0
             },
             "y_spread": {
