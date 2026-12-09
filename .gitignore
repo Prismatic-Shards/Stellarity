@@ -7,16 +7,14 @@ new_translations/
 .venv/
 
 craftsmith/
-nullscape_26_3/
+Nullscape_v2.0.0+26.3/
 
 build/
 .spyglassrc.json
 
+hs_err_pid22536.log
 stellarity-6.0.0.zip
 resource_pack.zip
-nullscape_compat_26_3.zip
-nullscape_compat_26_3.zip
-
 logs/2026-09-24-1.log.gz
 logs/2026-09-24-2.log.gz
 logs/2026-09-24-3.log.gz
@@ -25,8 +23,7 @@ logs/2026-09-24-5.log.gz
 logs/2026-09-24-6.log.gz
 logs/2026-09-24-7.log.gz
 logs/latest.log
-hs_err_pid22536.log
-
+nullscape_compat_26_3.zip
 shulking_citadel.nbt
 citadel_shell.nbt
 boss_core.nbt
