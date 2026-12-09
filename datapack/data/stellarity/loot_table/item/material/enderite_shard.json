@@ -5,7 +5,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:endermite_spawn_egg",
+          "name": "minecraft:enderman_spawn_egg",
           "modifier": [
             {
               "type": "minecraft:set_components",
