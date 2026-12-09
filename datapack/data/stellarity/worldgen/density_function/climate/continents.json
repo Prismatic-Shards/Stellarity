@@ -2,9 +2,17 @@
   "type": "minecraft:cache",
   "input": {
     "type": "minecraft:range_choice",
-    "input": "stellarity:main_island/avg",
-    "min_inclusive": -1000000,
-    "max_exclusive": 0.0019,
+    "input": {
+      "type": "minecraft:distance_to_point",
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "metric": "euclidean"
+    },
+    "min_inclusive": 0,
+    "max_exclusive": 700,
     "when_in_range": -2,
     "when_out_of_range": {
       "type": "minecraft:noise",
