@@ -280,6 +280,12 @@
             scoreboard objectives add stellarity.item.sandstorm_trident.id dummy
             scoreboard objectives add stellarity.item.sandstorm_trident.trail_pos dummy
 
+            
+          # Singularity Breaker 
+            scoreboard objectives add stellarity.item.singularity_breaker.cooldown dummy
+            scoreboard objectives add stellarity.item.singularity_breaker.pitch dummy
+            scoreboard objectives add stellarity.item.singularity_breaker.air_drag.timer dummy
+            
           scoreboard objectives add stellarity.item.elytra.damage dummy
           scoreboard objectives add stellarity.item.elytra.unbreaking dummy
 

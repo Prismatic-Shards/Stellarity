@@ -1,0 +1,43 @@
+{
+	"description": "",
+	"max_level": 1,
+	"slots": ["feet"],
+	"supported_items": [],
+	"weight": 1,
+	"anvil_cost": 0,
+	"min_cost": {
+		"base": 0,
+		"per_level_above_first": 0
+	},
+	"max_cost": {
+		"base": 0,
+		"per_level_above_first": 0
+	},
+	"effects": {
+		"minecraft:location_changed": [
+            {
+			"effect": {
+				"type": "all_of",
+				"effects": [{
+					"type": "explode",
+					"attribute_to_user": false,
+					"knockback_multiplier": 1,
+					"radius": 1,
+					"create_fire": false,
+					"block_interaction": "trigger",
+					"small_particle": {"type": "minecraft:block", "block_state": "air"},
+					"large_particle": {"type": "minecraft:block", "block_state": "air"},
+					"sound": {"sound_id": "stellarity:blank"}
+				},
+				{
+					"type": "run_function",
+					"function": "stellarity:item/singularity_breaker/kill_armor_stand"
+				}]
+			},
+			"requirements": {
+				"type": "enchantment_active_check",
+				"active": false
+			}
+		}]
+	}
+}

@@ -50,6 +50,13 @@
   execute if entity @s[predicate=stellarity:item/holding/stellar_striker] run function stellarity:item/stellar_striker/holding/loop
   execute if entity @s[tag=stellarity.holding_stellar_striker,predicate=!stellarity:item/holding/stellar_striker] run function stellarity:item/stellar_striker/holding/stop
 
+  
+# Singularity Breaker
+  execute as @a unless entity @s[scores={stellarity.item.singularity_breaker.cooldown=21..}] run scoreboard players add @s stellarity.item.singularity_breaker.cooldown 1
+  execute as @a store result score @s stellarity.item.singularity_breaker.pitch run data get entity @s Rotation[1] 1
+  execute as @a[tag=stellarity.singularity_breaker.recoil.user] run scoreboard players add @s stellarity.item.singularity_breaker.air_drag.timer 1
+  execute as @a[tag=stellarity.singularity_breaker.recoil.user,scores={stellarity.item.singularity_breaker.air_drag.timer=10..}] unless block ~ ~-1 ~ air run function stellarity:item/singularity_breaker/air_drag_check
+
 # Void Pendant
   execute if entity @s[predicate=stellarity:item/holding/void_pendant/amethyst] if score #stellarity.config stellarity.config.enable_void_pendant matches 1 run function stellarity:item/void_pendant/amethyst/loop
 

@@ -1,0 +1,47 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:warped_fungus_on_a_stick",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name":  {
+                  "translate": "item.stellarity.marshmallow_stick",
+                  "fallback": "Marshmallow on a Stick"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "item.stellarity.marshmallow_untoasted.description",
+                    "fallback": "Untoasted",
+                    "color": "#ffbb00",
+                    "italic": false
+                  }
+                ],
+                "minecraft:food": {
+                  "can_always_eat" : true,
+                  "nutrition": 0,
+                  "saturation": 0
+                },
+                "minecraft:consumable": {
+                  "animation": "spear",
+                  "consume_seconds": 100,
+                  "has_consume_particles": false
+                },
+                "minecraft:custom_data":  {
+                  "stellarity:item": "marshmallow_stick"
+                },
+                "minecraft:item_model": "stellarity:marshmallow_stick",
+                "minecraft:max_stack_size": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

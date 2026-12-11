@@ -1,0 +1,2 @@
+advancement revoke @s only stellarity:event/item/use_singularity_breaker
+execute if score @s stellarity.item.singularity_breaker.cooldown matches 20.. run function stellarity:item/singularity_breaker/recoil
