@@ -1,0 +1,45 @@
+{
+  "category": "stellarity:altar_of_the_accursed",
+  "slots": {
+    "container.0": {
+      "source": {
+        "type": "unjank:group",
+        "items": [
+          "stellarity:trinket/void_pendant/normal",
+          "stellarity:trinket/void_pendant/amethyst",
+          "stellarity:trinket/void_pendant/copper",
+          "stellarity:trinket/void_pendant/diamond",
+          "stellarity:trinket/void_pendant/emerald",
+          "stellarity:trinket/void_pendant/iron",
+          "stellarity:trinket/void_pendant/lapis",
+          "stellarity:trinket/void_pendant/netherite",
+          "stellarity:trinket/void_pendant/quartz"
+        ]
+      },
+      "count": 1
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:gold_ingot"
+        }
+      },
+      "count": 1
+    },
+    "container.2": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/material/enderite_shard"
+      },
+      "count": 1
+    },
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/trinket/void_pendant/gold"
+      },
+      "count": 1
+    }
+  }
+}

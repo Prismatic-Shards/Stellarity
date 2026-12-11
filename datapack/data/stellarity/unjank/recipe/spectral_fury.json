@@ -1,0 +1,41 @@
+{
+  "category": "stellarity:altar_of_the_accursed",
+  "slots": {
+    "container.0": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/weapon/sharanga"
+      }
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:phantom_membrane"
+        }
+      },
+      "count": 8
+    },
+    "container.2": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/material/enderite_smithing_template"
+      }
+    },
+    "container.3": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:diamond"
+        }
+      },
+      "count": 3
+    },
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/weapon/spectral_fury"
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "category": "stellarity:altar_of_the_accursed",
+  "slots": {
+    "container.0": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:bundle"
+        }
+      }
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:netherite_ingot"
+        }
+      },
+      "count": 4
+    },
+    "container.2": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:nether_star"
+        }
+      },
+      "count": 2
+    },
+    "container.3": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/material/enderite_shard"
+      },
+      "count": 64
+    },
+    "container.4": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/material/starlight_soot"
+      },
+      "count": 64
+    },
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/trinket/satchel_of_voids"
+      }
+    }
+  }
+}

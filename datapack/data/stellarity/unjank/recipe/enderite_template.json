@@ -1,0 +1,35 @@
+{
+  "category": "stellarity:altar_of_the_accursed",
+  "slots": {
+    "container.0": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/material/enderite_smithing_template"
+      },
+      "count": 1
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:purpur_block"
+        }
+      },
+      "count": 9
+    },
+    "container.2": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/material/enderite_shard"
+      },
+      "count": 5
+    },
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/material/enderite_smithing_template"
+      },
+      "count": 2
+    }
+  }
+}

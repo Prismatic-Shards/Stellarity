@@ -1,0 +1,9 @@
+{
+  "type": "unjank:item",
+  "item": {
+    "id": "minecraft:cauldron",
+    "components": {
+      "minecraft:item_name": "Cauldron Crafting"
+    }
+  }
+}
