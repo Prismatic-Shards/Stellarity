@@ -1,1 +1,0 @@
-$setblock ~ ~ ~ $(restore_here)

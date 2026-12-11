@@ -8,7 +8,7 @@
         "projection": "rigid",
         "override_liquid_settings": "ignore_waterlogging",
         "location": "stellarity:village/entities/1_bee",
-        "processors": "stellarity:ignore_structure_void"
+        "processors": "minecraft:empty"
       }
     },
     {
@@ -18,7 +18,7 @@
         "projection": "rigid",
         "override_liquid_settings": "ignore_waterlogging",
         "location": "stellarity:village/entities/2_bees",
-        "processors": "stellarity:ignore_structure_void"
+        "processors": "minecraft:empty"
       }
     },
     {
@@ -28,7 +28,7 @@
         "projection": "rigid",
         "override_liquid_settings": "ignore_waterlogging",
         "location": "stellarity:village/entities/3_bees",
-        "processors": "stellarity:ignore_structure_void"
+        "processors": "minecraft:empty"
       }
     }
   ]
