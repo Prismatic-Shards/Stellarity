@@ -12,7 +12,7 @@
       "metric": "euclidean"
     },
     "min_inclusive": 0,
-    "max_exclusive": 700,
+    "max_exclusive": 925,
     "when_in_range": -2,
     "when_out_of_range": {
       "type": "minecraft:noise",
