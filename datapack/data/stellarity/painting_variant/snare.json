@@ -1,9 +1,17 @@
 {
   "asset_id": "stellarity:snare",
-  "author": {
-    "color": "gray",
-    "translate": "painting.stellarity.snare.author"
-  },
+  "author": [
+    {
+      "color": "gray",
+      "translate": "painting.stellarity.snare.author"
+    },
+    {
+      "translate": "Stellarity",
+      "color": "#eaa7ff",
+      "font": "stellarity:tooltip",
+      "italic": false
+    }
+  ],
   "height": 1,
   "width": 1,
   "title": {

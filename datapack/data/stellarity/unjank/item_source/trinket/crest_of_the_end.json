@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/trinket/crest_of_the_end",
+  "after": {
+    "items": "minecraft:shield"
+  }
+}

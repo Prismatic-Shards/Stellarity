@@ -384,6 +384,23 @@
       "label": [
         {
           "atlas": "minecraft:items",
+          "sprite": "stellarity:item/reinforced_nautilus_armor"
+        }
+      ],
+      "tooltip": {
+        "translate": "item.stellarity.reinforced_nautilus_armor",
+        "fallback": "Reinforced Nautilus Armor"
+      },
+      "width": 20,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "loot give @s loot stellarity:item/armor/reinforced_nautilus_armor"
+      }
+    },
+    {
+      "label": [
+        {
+          "atlas": "minecraft:items",
           "sprite": "stellarity:item/ancient_wooden_sword"
         }
       ],
@@ -2402,57 +2419,6 @@
       "label": [
         {
           "atlas": "minecraft:gui",
-          "sprite": "stellarity:font/icon/ender_dirt_path"
-        }
-      ],
-      "tooltip": {
-        "translate": "block.stellarity.ender_dirt_path",
-        "fallback": "Ender Dirt Path"
-      },
-      "width": 20,
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "loot give @s loot stellarity:block/ender_dirt_path"
-      }
-    },
-    {
-      "label": [
-        {
-          "atlas": "minecraft:gui",
-          "sprite": "stellarity:font/icon/ender_dirt"
-        }
-      ],
-      "tooltip": {
-        "translate": "block.stellarity.ender_dirt",
-        "fallback": "Ender Dirt"
-      },
-      "width": 20,
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "loot give @s loot stellarity:block/ender_dirt"
-      }
-    },
-    {
-      "label": [
-        {
-          "atlas": "minecraft:gui",
-          "sprite": "stellarity:font/icon/ender_grass_block"
-        }
-      ],
-      "tooltip": {
-        "translate": "block.stellarity.ender_grass_block",
-        "fallback": "Ender Grass Block"
-      },
-      "width": 20,
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "loot give @s loot stellarity:block/ender_grass_block"
-      }
-    },
-    {
-      "label": [
-        {
-          "atlas": "minecraft:gui",
           "sprite": "stellarity:font/icon/enderite_block"
         }
       ],
@@ -2464,23 +2430,6 @@
       "action": {
         "type": "minecraft:run_command",
         "command": "loot give @s loot stellarity:block/enderite_block"
-      }
-    },
-    {
-      "label": [
-        {
-          "atlas": "minecraft:gui",
-          "sprite": "stellarity:font/icon/rooted_ender_dirt"
-        }
-      ],
-      "tooltip": {
-        "translate": "block.stellarity.rooted_ender_dirt",
-        "fallback": "Rooted Ender Dirt"
-      },
-      "width": 20,
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "loot give @s loot stellarity:block/rooted_ender_dirt"
       }
     },
     {

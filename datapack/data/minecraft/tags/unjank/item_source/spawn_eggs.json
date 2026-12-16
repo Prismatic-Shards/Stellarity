@@ -1,0 +1,9 @@
+{
+  "values": [
+    "stellarity:spawn_egg/voided_zombie_spawn_egg",
+    "stellarity:spawn_egg/voided_skeleton_spawn_egg",
+    "stellarity:spawn_egg/voided_slime_spawn_egg",
+    "stellarity:spawn_egg/voided_silverfish_spawn_egg",
+    "stellarity:spawn_egg/flesh_piglin_spawn_egg"
+  ]
+}

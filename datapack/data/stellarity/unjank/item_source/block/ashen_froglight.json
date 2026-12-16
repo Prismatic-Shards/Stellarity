@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:block/ashen_froglight",
+  "after": {
+    "items": "minecraft:pearlescent_froglight"
+  }
+}

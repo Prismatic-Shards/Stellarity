@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/golden_chorus_fruit",
+  "after": {
+    "items": "minecraft:chorus_fruit"
+  }
+}

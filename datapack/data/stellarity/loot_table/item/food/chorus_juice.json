@@ -12,7 +12,12 @@
               "components": {
                 "minecraft:item_model": "stellarity:chorus_juice",
                 "minecraft:custom_data": {
-                  "stellarity:item": "chorus_juice"
+                  "stellarity:item": "chorus_juice",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:custom_name": {
                   "translate": "item.stellarity.chorus_juice",

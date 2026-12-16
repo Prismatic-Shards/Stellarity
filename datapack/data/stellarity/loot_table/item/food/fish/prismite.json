@@ -6,14 +6,19 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:cooked_cod",
+          "name": "minecraft:poisonous_potato",
           "modifier": [
             {
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "stellarity:prismite",
                 "minecraft:custom_data": {
-                  "stellarity:item": "prismite"
+                  "stellarity:item": "prismite",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:item_name": {
                   "translate": "item.stellarity.prismite",

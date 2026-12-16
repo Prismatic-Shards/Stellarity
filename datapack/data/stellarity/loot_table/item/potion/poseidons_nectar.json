@@ -33,6 +33,7 @@
                 "minecraft:custom_data": {
                   "stellarity:item": "poseidons_nectar"
                 },
+                "minecraft:item_model": "stellarity:poseidon_nectar",
                 "minecraft:custom_name": {
                   "translate": "item.stellarity.poseidons_nectar",
                   "color": "yellow",

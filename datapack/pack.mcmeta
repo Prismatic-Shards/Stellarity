@@ -1,9 +1,9 @@
 {
   "id": "stellarity",
   "pack": {
-    "pack_format": 94,
+    "pack_format": 121,
     "max_format": 999,
-    "min_format": 94,
+    "min_format": 121,
     "description": [
       {
         "text": "This ender expansion is kinda beyond hardcore :drum:",
@@ -14,35 +14,13 @@
   "overlays": {
     "entries": [
       {
-        "directory": "overlay_data_26_2",
+        "directory": "overlay_data_26_3",
         "min_format": [
-          94,
-          1
+          121,
+          0
         ],
         "max_format": [
-          107,
-          1
-        ]
-      },
-      {
-        "directory": "overlay_data_26_1",
-        "min_format": [
-          94,
-          1
-        ],
-        "max_format": [
-          101,
-          1
-        ]
-      },
-      {
-        "directory": "overlay_data_1_21_11",
-        "min_format": [
-          94,
-          1
-        ],
-        "max_format": [
-          94,
+          121,
           1
         ]
       }

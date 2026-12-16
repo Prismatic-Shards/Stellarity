@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/material/hallowed_ingot",
+  "after": {
+    "items": "minecraft:iron_ingot"
+  }
+}

@@ -16,7 +16,7 @@
         },
         "item": {
           "items": [
-            "minecraft:cooked_cod"
+            "minecraft:poisonous_potato"
           ],
           "predicates": {
             "minecraft:custom_data": {

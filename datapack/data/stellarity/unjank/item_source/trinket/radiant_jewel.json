@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/trinket/radiant_jewel",
+  "after": {
+    "items": "minecraft:lead"
+  }
+}

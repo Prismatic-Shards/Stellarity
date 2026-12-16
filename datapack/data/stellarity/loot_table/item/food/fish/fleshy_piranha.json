@@ -6,14 +6,19 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:cooked_cod",
+          "name": "minecraft:poisonous_potato",
           "modifier": [
             {
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "stellarity:fleshy_piranha",
                 "minecraft:custom_data": {
-                  "stellarity:item": "fleshy_piranha"
+                  "stellarity:item": "fleshy_piranha",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:item_name": {
                   "translate": "item.stellarity.fleshy_piranha"

@@ -5,14 +5,19 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:pumpkin_pie",
+          "name": "minecraft:poisonous_potato",
           "modifier": [
             {
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "stellarity:chorus_pie",
                 "minecraft:custom_data": {
-                  "stellarity:item": "chorus_pie"
+                  "stellarity:item": "chorus_pie",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:item_name": {
                   "translate": "item.stellarity.chorus_pie",

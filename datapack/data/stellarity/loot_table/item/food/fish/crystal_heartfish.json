@@ -6,14 +6,19 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:cooked_cod",
+          "name": "minecraft:poisonous_potato",
           "modifier": [
             {
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "stellarity:crystal_heartfish",
                 "minecraft:custom_data": {
-                  "stellarity:item": "crystal_heartfish"
+                  "stellarity:item": "crystal_heartfish",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "rarity": "epic",
                 "minecraft:item_name": {

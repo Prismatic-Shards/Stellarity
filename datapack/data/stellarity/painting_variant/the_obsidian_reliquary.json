@@ -1,9 +1,17 @@
 {
   "asset_id": "stellarity:the_obsidian_reliquary",
-  "author": {
-    "color": "gray",
-    "translate": "painting.stellarity.the_obsidian_reliquary.author"
-  },
+  "author": [
+    {
+      "color": "gray",
+      "translate": "painting.stellarity.the_obsidian_reliquary.author"
+    },
+    {
+      "translate": "Stellarity",
+      "color": "#eaa7ff",
+      "font": "stellarity:tooltip",
+      "italic": false
+    }
+  ],
   "height": 2,
   "width": 2,
   "title": {

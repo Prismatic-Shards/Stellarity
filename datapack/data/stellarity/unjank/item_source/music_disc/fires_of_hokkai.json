@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/music_disc/fires_of_hokkai",
+  "after": {
+    "items": "minecraft:music_disc_tears"
+  }
+}

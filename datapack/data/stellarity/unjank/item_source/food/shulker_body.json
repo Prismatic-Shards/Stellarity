@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/shulker_body",
+  "after": {
+    "items": "minecraft:spider_eye"
+  }
+}

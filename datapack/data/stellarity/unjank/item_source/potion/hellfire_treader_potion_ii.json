@@ -1,0 +1,12 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/potion/hellfire_treader_potion_ii",
+  "after": {
+    "items": "minecraft:potion",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_fire_resistance"
+      }
+    } 
+  }
+}

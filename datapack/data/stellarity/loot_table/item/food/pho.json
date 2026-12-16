@@ -12,7 +12,12 @@
               "components": {
                 "minecraft:item_model": "stellarity:pho",
                 "minecraft:custom_data": {
-                  "stellarity:item": "pho"
+                  "stellarity:item": "pho",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:food": {
                   "nutrition": 13,

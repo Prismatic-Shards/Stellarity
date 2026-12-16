@@ -5,7 +5,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:iron_leggings",
+          "name": "minecraft:netherite_leggings",
           "modifier": [
             {
               "type": "minecraft:set_lore",
@@ -56,10 +56,6 @@
             {
               "type": "minecraft:set_components",
               "components": {
-                "tooltip_display": {
-                  "hidden_components": ["dyed_color"]
-                },
-                "minecraft:dyed_color": 16552659,
                 "minecraft:item_model": "stellarity:floral_leggings",
                 "minecraft:custom_data": {
                   "stellarity:item": "floral_leggings"

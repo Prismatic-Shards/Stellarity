@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/chorus_pie",
+  "after": {
+    "items": "minecraft:pumpkin_pie"
+  }
+}

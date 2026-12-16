@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/material/chorus_plating",
+  "after": {
+    "items": "minecraft:netherite_ingot"
+  }
+}

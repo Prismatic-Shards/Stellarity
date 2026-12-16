@@ -1,0 +1,8 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/weapon/ancient_wooden_sword",
+  "after": {
+    "items": "minecraft:painting"
+  },
+  "operator": true
+}

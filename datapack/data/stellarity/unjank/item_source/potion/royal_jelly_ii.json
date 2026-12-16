@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/potion/royal_jelly_ii",
+  "after": {
+    "items": "minecraft:honey_bottle"
+  }
+}

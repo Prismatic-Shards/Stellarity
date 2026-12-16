@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/armor/reinforced_horse_armor",
+  "after": {
+    "items": "minecraft:netherite_horse_armor"
+  }
+}

@@ -10,8 +10,4 @@ loot give @s loot stellarity:block/pixie_in_a_jar/yellow
 
 loot give @s loot stellarity:block/ashen_froglight
 
-loot give @s loot stellarity:block/ender_dirt
-loot give @s loot stellarity:block/ender_dirt_path
-loot give @s loot stellarity:block/ender_grass_block
-loot give @s loot stellarity:block/rooted_ender_dirt
 loot give @s loot stellarity:block/enderite_block

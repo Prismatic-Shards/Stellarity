@@ -1,16 +1,17 @@
 {
   "schemaVersion": 1,
   "id": "stellarity",
-  "version": "6.0.2",
+  "version": "6.1.0",
   "name": "Stellarity",
   "description": "Extreme rehaul and expansion of The End! 'We have End Update at home.'",
   "authors": ["kohara"],
   "contributors": [
     "BananaKingXO (Developer)",
     "Coder2195 (Developer)",
-    "Alligator_Gamer (Artist)",
-    "WildPlacedPixel (Artist)",
     "Midas (Artist)",
+    "Alligator_Gamer (Artist)",
+    "enxorbyte (Artist)",
+    "WildPlacedPixel (Artist)",
     "brokenemp (Artist)",
     "Dat1Mexican (RP Bedrock Port)",
     "Bush_King (Builder)",
@@ -26,6 +27,11 @@
   "environment": "*",
   "depends": {
     "fabric-resource-loader-v0": "*"
+  },
+  "suggests": {
+    "unjank" : "*",
+    "entity_texture_features" : "*",
+    "entity_model_features" : "*"
   },
   "custom": {
     "modmenu": {

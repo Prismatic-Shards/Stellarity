@@ -1,9 +1,17 @@
 {
   "asset_id": "stellarity:end",
-  "author": {
-    "color": "gray",
-    "translate": "painting.stellarity.end.author"
-  },
+  "author": [
+    {
+      "color": "gray",
+      "translate": "painting.stellarity.end.author"
+    },
+    {
+      "translate": "Stellarity",
+      "color": "#eaa7ff",
+      "font": "stellarity:tooltip",
+      "italic": false
+    }
+  ],
   "height": 5,
   "width": 5,
   "title": {

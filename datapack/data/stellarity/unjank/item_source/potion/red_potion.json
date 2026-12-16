@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/potion/red_potion",
+  "after": {
+    "items": "minecraft:honey_bottle"
+  }
+}

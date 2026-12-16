@@ -1,0 +1,84 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_nautilus_armor",
+          "modifier": [
+            {
+              "type": "minecraft:set_attributes",
+              "modifiers": [
+                {
+                  "attribute": "minecraft:armor",
+                  "id": "minecraft:armor.body",
+                  "amount": 22,
+                  "operation": "add_value",
+                  "slot": "body"
+                },
+                {
+                  "attribute": "minecraft:armor_toughness",
+                  "id": "minecraft:armor.body",
+                  "amount": 4,
+                  "operation": "add_value",
+                  "slot": "body"
+                },
+                {
+                  "attribute": "minecraft:movement_speed",
+                  "id": "minecraft:armor.body",
+                  "amount": 0.1,
+                  "operation": "add_multiplied_base",
+                  "slot": "body"
+                },
+                {
+                  "attribute": "minecraft:movement_efficiency",
+                  "id": "minecraft:armor.body",
+                  "amount": 0.5,
+                  "operation": "add_value",
+                  "slot": "body"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:set_lore",
+              "entity": "this",
+              "lore": [
+                "",
+                {
+                  "translate": "Stellarity",
+                  "color": "#eaa7ff",
+                  "font": "stellarity:tooltip",
+                  "italic": false
+                }
+              ],
+              "mode": "replace_all"
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "stellarity:reinforced_nautilus_armor",
+                "minecraft:custom_data": {
+                  "stellarity:item": "reinforced_nautilus_armor"
+                },
+                "minecraft:equippable": {
+                  "slot": "body",
+                  "asset_id": "stellarity:reinforced",
+                  "equip_sound": "minecraft:item.armor.equip_netherite"
+                },
+                "minecraft:damage_resistant": {
+                  "types": "#is_fire"
+                },
+                "rarity": "uncommon",
+                "minecraft:item_name": {
+                  "translate": "item.stellarity.reinforced_nautilus_armor",
+                  "color": "#976A97"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

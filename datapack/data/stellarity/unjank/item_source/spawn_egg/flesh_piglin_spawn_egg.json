@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/spawn_egg/flesh_piglin",
+  "after": {
+    "items": "minecraft:zombified_piglin_spawn_egg"
+  }
+}

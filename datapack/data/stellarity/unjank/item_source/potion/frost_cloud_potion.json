@@ -1,0 +1,12 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/potion/frost_cloud_potion",
+  "after": {
+    "items": "minecraft:lingering_potion",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_slowness"
+      }
+    } 
+  }
+}

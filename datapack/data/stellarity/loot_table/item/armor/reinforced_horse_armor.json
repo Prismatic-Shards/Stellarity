@@ -5,7 +5,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:leather_horse_armor",
+          "name": "minecraft:netherite_horse_armor",
           "modifier": [
             {
               "type": "minecraft:set_attributes",
@@ -13,14 +13,14 @@
                 {
                   "attribute": "minecraft:armor",
                   "id": "minecraft:armor.body",
-                  "amount": 16,
+                  "amount": 22,
                   "operation": "add_value",
                   "slot": "body"
                 },
                 {
                   "attribute": "minecraft:armor_toughness",
                   "id": "minecraft:armor.body",
-                  "amount": 6,
+                  "amount": 4,
                   "operation": "add_value",
                   "slot": "body"
                 },
@@ -57,13 +57,14 @@
             {
               "type": "minecraft:set_components",
               "components": {
-                "tooltip_display": {
-                  "hidden_components": ["dyed_color"]
-                },
-                "minecraft:dyed_color": 12219878,
                 "minecraft:item_model": "stellarity:reinforced_horse_armor",
                 "minecraft:custom_data": {
                   "stellarity:item": "reinforced_horse_armor"
+                },
+                "minecraft:equippable": {
+                  "slot": "body",
+                  "asset_id": "stellarity:reinforced",
+                  "equip_sound": "minecraft:item.armor.equip_netherite"
                 },
                 "minecraft:damage_resistant": {
                   "types": "#is_fire"

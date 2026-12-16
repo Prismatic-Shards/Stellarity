@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/fish/ender_koi",
+  "after": {
+    "items": "minecraft:tropical_fish"
+  }
+}

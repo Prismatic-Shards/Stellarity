@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/weapon/starless_scythe",
+  "after": {
+    "items": "minecraft:mace"
+  }
+}

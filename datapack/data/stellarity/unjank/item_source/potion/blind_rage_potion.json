@@ -1,0 +1,12 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/potion/blind_rage_potion",
+  "after": {
+    "items": "minecraft:potion",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_strength"
+      }
+    } 
+  }
+}

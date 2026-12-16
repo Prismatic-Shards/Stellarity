@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/fish/crystal_heartfish",
+  "after": {
+    "items": "minecraft:tropical_fish"
+  }
+}

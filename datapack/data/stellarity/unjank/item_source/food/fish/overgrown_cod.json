@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/fish/overgrown_cod",
+  "after": {
+    "items": "minecraft:cooked_cod"
+  }
+}

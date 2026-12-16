@@ -31,7 +31,12 @@
               "components": {
                 "minecraft:item_model": "stellarity:shulker_pickaxe",
                 "minecraft:custom_data": {
-                  "stellarity:item": "shulker_pickaxe"
+                  "stellarity:item": "shulker_pickaxe",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:max_damage": 2701,
                 "minecraft:item_name": {

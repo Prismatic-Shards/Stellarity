@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:block/phantom_item_frame",
+  "after": {
+    "items": "minecraft:glow_item_frame"
+  }
+}

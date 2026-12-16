@@ -1,0 +1,12 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/potion/lifeforce_potion_ext",
+  "after": {
+    "items": "minecraft:potion",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_healing"
+      }
+    } 
+  }
+}

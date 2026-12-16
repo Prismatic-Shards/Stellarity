@@ -31,7 +31,12 @@
               "components": {
                 "minecraft:item_model": "stellarity:shulker_shovel",
                 "minecraft:custom_data": {
-                  "stellarity:item": "shulker_shovel"
+                  "stellarity:item": "shulker_shovel",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:max_damage": 2701,
                 "minecraft:item_name": {

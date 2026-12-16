@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/material/enderite_shard",
+  "after": {
+    "items": "minecraft:amethyst_shard"
+  }
+}

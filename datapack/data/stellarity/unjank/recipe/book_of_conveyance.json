@@ -1,0 +1,35 @@
+{
+  "category": "stellarity:altar_of_the_accursed",
+  "slots": {
+    "container.0": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:book"
+        }
+      }
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/material/enderite_shard"
+      },
+      "count": 32
+    },
+    "container.2": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:ender_pearl"
+        }
+      },
+      "count": 16
+    },
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/spellbook/book_of_jinx"
+      }
+    }
+  }
+}

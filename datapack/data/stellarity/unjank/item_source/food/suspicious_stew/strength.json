@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/suspicious_stew/strength",
+  "after": {
+    "items": "minecraft:suspicious_stew"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/trinket/satchel_of_voids",
+  "after": {
+    "items": "minecraft:lead"
+  }
+}

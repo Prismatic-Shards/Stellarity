@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/book/flavors_of_the_void",
+  "after": {
+    "items": "minecraft:map"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/food/fish/goosh",
+  "after": {
+    "items": [
+      "minecraft:tropical_fish",
+      "minecraft:slime_ball"
+    ]
+  }
+}

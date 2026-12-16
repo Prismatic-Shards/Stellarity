@@ -1,9 +1,17 @@
 {
   "asset_id": "stellarity:majestical_brew",
-  "author": {
-    "color": "gray",
-    "translate": "painting.stellarity.majestical_brew.author"
-  },
+  "author": [
+    {
+      "color": "gray",
+      "translate": "painting.stellarity.majestical_brew.author"
+    },
+    {
+      "translate": "Stellarity",
+      "color": "#eaa7ff",
+      "font": "stellarity:tooltip",
+      "italic": false
+    }
+  ],
   "height": 3,
   "width": 3,
   "title": {

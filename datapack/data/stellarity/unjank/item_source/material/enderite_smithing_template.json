@@ -1,0 +1,7 @@
+{
+  "type": "unjank:loot",
+  "loot": "stellarity:item/material/enderite_smithing_template",
+  "after": {
+    "items": "minecraft:netherite_upgrade_smithing_template"
+  }
+}

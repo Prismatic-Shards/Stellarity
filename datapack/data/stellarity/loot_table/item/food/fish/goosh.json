@@ -13,7 +13,12 @@
                             "components": {
                                 "minecraft:item_model": "stellarity:goosh",
                                 "minecraft:custom_data": {
-                                    "stellarity:item": "goosh"
+                                    "stellarity:item": "goosh",
+                                    "smithed": {
+                                        "ignore": {
+                                            "functionality": true
+                                        }
+                                    }
                                 },
                                 "minecraft:item_name": {
                                     "translate": "item.stellarity.goosh"

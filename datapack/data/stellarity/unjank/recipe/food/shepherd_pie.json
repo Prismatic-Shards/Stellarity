@@ -1,0 +1,42 @@
+{
+  "category": "stellarity:cauldron_crafting",
+  "slots": {
+    "container.0": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/food/shulker_body"
+      }
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:golden_carrot"
+        }
+      }
+    },
+    "container.2": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:baked_potato"
+        }
+      }
+    },
+    "container.3": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:chorus_fruit"
+        }
+      },
+      "count": 2
+    },
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "stellarity:item/food/shepherd_pie"
+      }
+    }
+  }
+}

@@ -5,14 +5,19 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:tropical_fish",
+          "name": "minecraft:poisonous_potato",
           "modifier": [
             {
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "stellarity:prismatic_sushi",
                 "minecraft:custom_data": {
-                  "stellarity:item": "prismatic_sushi"
+                  "stellarity:item": "prismatic_sushi",
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
                 },
                 "minecraft:food": {
                   "nutrition": 4,
