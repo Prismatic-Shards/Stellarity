@@ -5,25 +5,33 @@
     "input": {
       "type": "minecraft:gradient",
       "axis": "y",
-      "from_coordinate": 0,
-      "to_coordinate": 256,
-      "from_value": 0,
-      "to_value": 256
+      "from_coordinate": {
+        "above_bottom": 0
+      },
+      "to_coordinate": {
+        "below_top": 0
+      },
+      "from_value": -64,
+      "to_value": 320
     },
-    "min_inclusive": 0,
-    "max_exclusive": 1,
+    "min_inclusive": -64,
+    "max_exclusive": -62,
     "when_in_range": 2,
     "when_out_of_range": {
       "type": "minecraft:mul",
       "left": {
         "type": "minecraft:gradient",
         "axis": "y",
-        "from_coordinate": 24,
-        "to_coordinate": 256,
+        "from_coordinate": {
+          "above_bottom": 24
+        },
+        "to_coordinate": {
+          "below_top": 0
+        },
         "from_value": -2,
         "to_value": 2
       },
-      "right": "stellarity:offset"
+      "right": "stellarity:base/offset"
     }
   }
 }

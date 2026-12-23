@@ -2,15 +2,7 @@
   "type": "minecraft:cache",
   "input": {
     "type": "minecraft:range_choice",
-    "input": {
-      "type": "minecraft:distance_to_point",
-      "point": [
-        0,
-        0,
-        0
-      ],
-      "metric": "euclidean"
-    },
+    "input": "stellarity:main_island/distance",
     "min_inclusive": 0,
     "max_exclusive": 950,
     "when_in_range": -2,

@@ -26,7 +26,7 @@
   "ambient_light": 0.25,
   "logical_height": 384,
   "infiniburn": "#minecraft:infiniburn_end",
-  "min_y": 0,
+  "min_y": -64,
   "height": 384,
   "monster_spawn_light_level": {
     "type": "minecraft:uniform",

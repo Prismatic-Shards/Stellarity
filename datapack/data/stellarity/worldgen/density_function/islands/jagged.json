@@ -1,0 +1,9 @@
+{
+	"type": "half_negative",
+	"input": {
+		"type": "noise",
+		"noise": "stellarity:jagged",
+		"xz_scale": 1500,
+		"y_scale": 0
+	}
+}

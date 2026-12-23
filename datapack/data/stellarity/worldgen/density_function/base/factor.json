@@ -1,8 +1,6 @@
 {
   "type": "minecraft:cache",
   "input": {
-    "type": "minecraft:cache",
-    "input": {
       "type": "minecraft:add",
       "left": -0.1,
       "right": {
@@ -297,4 +295,3 @@
       }
     }
   }
-}

@@ -1,6 +1,4 @@
 {
-  "type": "minecraft:cache",
-  "input": {
     "type": "minecraft:cache",
     "input": {
       "type": "minecraft:mul",
@@ -276,4 +274,3 @@
       "right": 1.88
     }
   }
-}

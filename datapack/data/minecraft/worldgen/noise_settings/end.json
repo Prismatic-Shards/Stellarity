@@ -4,7 +4,7 @@
   "legacy_random_source": false,
   "default_fluid": "minecraft:air",
   "noise": {
-    "min_y": 0,
+    "min_y": -64,
     "height": 384
   },
   "noise_router": {

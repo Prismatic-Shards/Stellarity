@@ -1,15 +1,4 @@
 {
-  "left": 4,
-  "right": {
-    "input": {
-      "left": "stellarity:climate/depth",
-      "right": {
-        "input": "stellarity:factor",
-        "type": "minecraft:cache"
-      },
-      "type": "minecraft:mul"
-    },
-    "type": "minecraft:quarter_negative"
-  },
-  "type": "minecraft:mul"
+  "type": "constant",
+  "value": 0
 }

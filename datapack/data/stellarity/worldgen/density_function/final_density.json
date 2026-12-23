@@ -1,53 +1,27 @@
 {
   "type": "minecraft:add",
   "left": {
-    "type": "minecraft:range_choice",
-    "input": {
-      "type": "minecraft:distance_to_point",
-      "point": [
-        0,
-        0,
-        0
-      ],
-      "metric": "euclidean"
-    },
-    "min_inclusive": 0,
-    "max_exclusive": 650,
-    "when_in_range": "stellarity:main_island/island",
-    "when_out_of_range": {
-      "type": "minecraft:add",
-      "left": {
-        "type": "minecraft:min",
-        "left": "stellarity:sloped_cheese",
-        "right": "stellarity:cave/noodle"
-      },
-      "right": {
-        "type": "minecraft:spline",
-        "spline": {
-          "coordinate": {
-            "type": "minecraft:distance_to_point",
-            "point": [
-              0,
-              0,
-              0
-            ],
-            "metric": "euclidean"
+    "type": "lerp",
+    "alpha": {
+      "type": "spline",
+      "spline": {
+        "coordinate": "stellarity:main_island/distance",
+        "points": [
+          {
+            "location": 950,
+            "derivative": 0,
+            "value": 0
           },
-          "points": [
-            {
-              "location": 700,
-              "value": -0.5,
-              "derivative": 0.0
-            },
-            {
-              "location": 1000,
-              "value": 0.0,
-              "derivative": 0.0
-            }
-          ]
-        }
+          {
+            "location": 1200,
+            "derivative": 0,
+            "value": 1
+          }
+        ]
       }
-    }
+    },
+    "first": "stellarity:main_island/island",
+    "second": "stellarity:islands/lower_and_upper_bounds"
   },
   "right": {
     "type": "minecraft:beardifier"

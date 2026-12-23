@@ -1,0 +1,197 @@
+{
+	"type": "upscale",
+	"x": {
+		"cell_size": 8,
+		"mode": "interpolate_linear"
+	},
+	"y": {
+		"cell_size": 4,
+		"mode": "interpolate_linear"
+	},
+	"z": {
+		"cell_size": 8,
+		"mode": "interpolate_linear"
+	},
+	"input": {
+		"type": "add",
+		"left": {
+			"type": "mul",
+			"left": 4,
+			"right": {
+				"type": "quarter_negative",
+				"input": {
+					"type": "mul",
+					"left": "stellarity:base/factor",
+					"right": {
+						"type": "add",
+						"left": "stellarity:climate/depth",
+						"right": {
+							"type": "mul",
+							"right": "stellarity:islands/jagged",
+							"left": {
+								"type": "cache",
+								"input": {
+									"type": "slice",
+									"axis": "y",
+									"coordinate": 0,
+									"input": {
+										"type": "mul",
+										"left": "stellarity:islands/blend_alpha",
+										"right": {
+											"type": "clamp",
+											"min": 0,
+											"max": 1.28,
+											"input": {
+												"type": "minecraft:spline",
+												"spline": {
+													"coordinate": "stellarity:climate/continents",
+													"points": [
+														{
+															"location": 0,
+															"value": {
+																"coordinate": "stellarity:climate/erosion",
+																"points": [
+																	{
+																		"location": 0.3,
+																		"value": 0,
+																		"derivative": 0
+																	},
+																	{
+																		"location": 0.4,
+																		"value": {
+																			"coordinate": "stellarity:climate/ridges",
+																			"points": [
+																				{
+																					"location": 0,
+																					"value": 0,
+																					"derivative": 1.75
+																				}
+																			]
+																		},
+																		"derivative": 0
+																	}
+																]
+															},
+															"derivative": 0
+														},
+														{
+															"location": 0.15,
+															"value": 0,
+															"derivative": 0
+														},
+														{
+															"location": 0.3,
+															"value": {
+																"coordinate": "stellarity:climate/erosion",
+																"points": [
+																	{
+																		"location": -0.3,
+																		"value": {
+																			"coordinate": "stellarity:climate/ridges",
+																			"points": [
+																				{
+																					"location": -0.5,
+																					"value": 0.65,
+																					"derivative": 0
+																				},
+																				{
+																					"location": -0.3,
+																					"value": 0,
+																					"derivative": -3
+																				},
+																				{
+																					"location": 0,
+																					"value": 0,
+																					"derivative": 0
+																				},
+																				{
+																					"location": 0.3,
+																					"value": 0,
+																					"derivative": 4
+																				},
+																				{
+																					"location": 0.5,
+																					"value": 0.85,
+																					"derivative": 0
+																				}
+																			]
+																		},
+																		"derivative": 0
+																	},
+																	{
+																		"location": 0,
+																		"value": {
+																			"coordinate": "stellarity:climate/ridges",
+																			"points": [
+																				{
+																					"location": -0.5,
+																					"value": 0.15,
+																					"derivative": 0
+																				},
+																				{
+																					"location": -0.3,
+																					"value": 0,
+																					"derivative": 1.5
+																				},
+																				{
+																					"location": 0,
+																					"value": 0,
+																					"derivative": 0
+																				}
+																			]
+																		},
+																		"derivative": 0
+																	},
+																	{
+																		"location": 0.3,
+																		"value": {
+																			"coordinate": "stellarity:climate/ridges",
+																			"points": [
+																				{
+																					"location": -0.5,
+																					"value": 0,
+																					"derivative": 0
+																				},
+																				{
+																					"location": -0.3,
+																					"value": 0,
+																					"derivative": 0
+																				},
+																				{
+																					"location": 0,
+																					"value": 0,
+																					"derivative": 0
+																				},
+																				{
+																					"location": 0.3,
+																					"value": 0,
+																					"derivative": 0
+																				},
+																				{
+																					"location": 0.5,
+																					"value": 0,
+																					"derivative": 0
+																				}
+																			]
+																		},
+																		"derivative": 0
+																	}
+																]
+															},
+															"derivative": 0
+														}
+													]
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		"right": "stellarity:islands/base_3d_noise"
+	}
+}

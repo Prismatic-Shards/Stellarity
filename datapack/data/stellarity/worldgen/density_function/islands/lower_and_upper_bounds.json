@@ -1,0 +1,53 @@
+{
+  "type": "cache",
+  "input": {
+    "type": "minecraft:blend_density",
+    "input": {
+      "type": "minecraft:add",
+      "left": -1.4,
+      "right": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:gradient",
+          "axis": "y",
+          "from_coordinate": {
+            "above_bottom": 10
+          },
+          "to_coordinate": {
+            "above_bottom": 27
+          },
+          "from_value": 0,
+          "to_value": 1
+        },
+        "right": {
+          "type": "minecraft:add",
+          "left": 1.4,
+          "right": {
+            "type": "minecraft:add",
+            "left": -0.1,
+            "right": {
+              "type": "minecraft:mul",
+              "left": {
+                "type": "minecraft:gradient",
+                "axis": "y",
+                "from_coordinate": {
+                  "below_top": 165
+                },
+                "to_coordinate": {
+                  "below_top": 90
+                },
+                "from_value": 1,
+                "to_value": 0
+              },
+              "right": {
+                "type": "minecraft:add",
+                "left": 0.1,
+                "right": "stellarity:islands/shaper"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

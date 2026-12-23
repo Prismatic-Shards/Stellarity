@@ -1,6 +1,4 @@
 {
-  "type": "minecraft:cache",
-  "input": {
     "type": "minecraft:cache",
     "input": {
       "type": "minecraft:spline",
@@ -229,4 +227,3 @@
       }
     }
   }
-}
