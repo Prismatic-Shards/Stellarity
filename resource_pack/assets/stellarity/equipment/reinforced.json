@@ -2,12 +2,12 @@
   "layers": {
     "horse_body": [
       {
-        "texture": "stellarity:reinforced_horse_armor"
+        "texture": "stellarity:reinforced"
       }
     ],
     "nautilus_body": [
       {
-        "texture": "stellarity:reinforced_nautilus_armor"
+        "texture": "stellarity:reinforced"
       }
     ]
   }
